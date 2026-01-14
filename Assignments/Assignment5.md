@@ -14,24 +14,31 @@ The goal of Assignment 5 is to give you experience working with a [REST API](htt
 In this assignment your app needs to:
 
 * **Have a simple UI**
-  * Your UI should be user-friendly. Every feature should have a purpose, and it should be clear to users how they can interact with each feature.
+  * Create a simple UI to present data retrieved from a REST API. Your UI should be user-friendly. Every feature should have a purpose, and it should be clear to users how they can interact with each feature.
 * **Retrieve data from a REST API**
   * You must successfully make at least one HTTP GET request using the [Dart http package](https://pub.dev/packages/http) to fetch data from an external API (a third-party service that you do not have direct control over).
     * The data returned by your chosen REST API should contain at least one object that is composed of at least three fields that can be effectively displayed or used.
   * To receive full credit for this assignment, use a different REST API from the one demonstrated in class.
     * Feel free to use a free and public API. Some free/public APIs require an API key, but you do not need to use an API Key for this assignment.
+* **Have a UI that reflects loading, success, and error states of the request**
+    * Update the UI based on the asynchronous request state. This means the user should be able to see a loading indicator while the request is in progress and an error message if there is an error (need to handle request failure gracefully), and once the request completes successfully, the data should be displayed.
 * **Display data received from a REST API in the View**
-  * Present the data received from the REST API in a clear and user-friendly manner within the view (so that users can see a representation of the state of the resource in the user interface).
+  * Store and display parsed JSON data from the REST API using application state. Present the data in a clear and user-friendly manner within the view (so that users can see a representation of the state of the resource in the user interface).
     * You are not required to display the entire response, but you must showcase at least one object and at least three different fields from the object, utilizing widgets to effectively display the values (e.g. using Text, ListTile, or Card) or using the values in a meaningful way (e.g. launching a URL with a GestureDetector or button)
     * The data should not be presented in its raw transferred state (e.g. if you receive JSON data, the data should not be displayed in JSON format). Instead, use appropriate widgets to provide a clear and visually appealing representation.
 
+
 Also make sure that you:
-  * Submit the assignment correctly
-    * Use a branch called `assignment5`
-    * Submit to your CSCI567 GitLab repo
-      * You may submit your app as either an Android app or a web app. Your CSCI567 GitLab repo on the `assignment5` branch should contain (at minimum):
-        * Android submission: the code for your app (the project directory) and the APK file that you created for your app
-        * Web submission: the code for your app (the project directory), the `.gitlab-ci.yml` file that defines the CI/CD pipeline for your GitLab repo, and a file called `web.md` that contains the URL to your project hosted online through GitLab Pages
+* Include at least one meaningful modification beyond the in-class example
+  * In-class examples demonstrate core patterns and concepts. You may use these examples as a starting point, but each assignment submission must include one or more meaningful modifications or extensions.
+    * The assignment requirements already require you to make a modification beyond the class example (use a different REST API from the one demo-ed in class)
+    * You are encouraged to explore the data, display additional fields from the API response, add basic filtering or sorting, etc.
+* Submit the assignment correctly
+  * Use a branch called `assignment5`
+  * Submit to your CSCI567 GitLab repo
+    * You may submit your app as either an Android app or a web app. Your CSCI567 GitLab repo on the `assignment5` branch should contain (at minimum):
+      * Android submission: the code for your app (the project directory) and the APK file that you created for your app
+      * Web submission: the code for your app (the project directory), the `.gitlab-ci.yml` file that defines the CI/CD pipeline for your GitLab repo, and a file called `web.md` that contains the URL to your project hosted online through GitLab Pages
 
 As long as your app does the tasks described above and is submitted correctly, you will get credit for this assignment.
 

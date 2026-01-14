@@ -1,6 +1,6 @@
 # Assignment 7 - Camera or Location
 
-The goal of Assignment 7 is to give you experience working with the camera or location services on a device. There are special installation and usage instructions for working with these features on a device (such as adding permissions). One requirement of your Final Project is that it needs to utilize the camera or location services on the device, so this assignment will help you prepare for the Final Project and complete the first steps necessary to work with hardware features (you should plan on expanding beyond the requirements of this assignment for the final project).
+The goal of Assignment 7 is to give you experience working with device hardware features, specifically the camera or location services. Accessing these features requires additional setup and platform-specific configuration, such as declaring permissions and handling user consent. This assignment introduces the steps necessary to interact with hardware features and manage their asynchronous behavior within your app. You will also need to consider how hardware features behave differently across platforms (Android vs web). One requirement of your Final Project is that it needs to utilize the camera or location services on the device, so this assignment serves as a foundation that you should plan to extend and build upon for your final submission.
 
 * [Requirements](#requirements)
 * [Getting Graded](#getting-graded)
@@ -25,14 +25,20 @@ In this assignment your app needs to do the following:
     * Current location should be updated and displayed in the simple UI as it changes. This can be kept as a string representation of the location.
     * It isn't required to put the location on a map, but if you plan to use location in your project, this would be a good stretch goal to attempt here.
     * If you choose this option, I recommend using the [geolocator](https://pub.dev/packages/geolocator) plugin.
+* Note: Some hardware APIs (such as `image_picker`) use system-managed interfaces that do not require explicit runtime permission requests (the user manually selecting a specific photo or taking a picture within the system interface is treated as implied consent). Other APIs (including ones for location services and other more custom camera packages) do require handling permissions. Your API should follow the requirements of the API you choose.
 
 Also make sure that you:
-  * Submit the assignment correctly
-    * Use a branch called `assignment7`
-    * Submit to your CSCI567 GitLab repo
-      * You may submit your app as either an Android app or a web app. Your CSCI567 GitLab repo on the `assignment7` branch should contain (at minimum):
-        * Android submission: the code for your app (the project directory) and the APK file that you created for your app
-        * Web submission: the code for your app (the project directory), the `.gitlab-ci.yml` file that defines the CI/CD pipeline for your GitLab repo, and a file called `web.md` that contains the URL to your project hosted online through GitLab Pages
+* Include at least one meaningful modification beyond the in-class example
+  * In-class examples demonstrate core patterns and concepts. You may use these examples as a starting point, but each assignment submission must include one or more meaningful modifications or extensions.
+    * For camera image, you could provide the option to pick an image from both the camera and the gallery, change the layout when an image is presented (e.g. a larger preview), disable the "pick image" button after an image is selected and display a "clear image" or "retake photo" button, display the image's file path or the date/time the image was captured, apply basic styling to the image (e.g. rounded corners, a border), etc.
+    * For location services, you could display additional metadata (e.g. timestamp, accuracy), add a button to re-request or refresh data, use custom formatting for displaying the coordinates, change the UI based on permission state and handle permission denial with a custom user-visible message, etc.
+    * Note: More extensions/modifications are expected for the final project, but one of these simple updates works fine for this assignment.
+* Submit the assignment correctly
+  * Use a branch called `assignment7`
+  * Submit to your CSCI567 GitLab repo
+    * You may submit your app as either an Android app or a web app. Your CSCI567 GitLab repo on the `assignment7` branch should contain (at minimum):
+      * Android submission: the code for your app (the project directory) and the APK file that you created for your app
+      * Web submission: the code for your app (the project directory), the `.gitlab-ci.yml` file that defines the CI/CD pipeline for your GitLab repo, and a file called `web.md` that contains the URL to your project hosted online through GitLab Pages
 
 As long as your app does the tasks described above and is submitted correctly, you will get credit for this assignment.
 

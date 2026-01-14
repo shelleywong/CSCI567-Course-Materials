@@ -1,6 +1,6 @@
 # Assignment 4 - Persistent Data on Client
 
-The goal of Assignment 4 is for you to get experience with local data persistence (data storage on the client), handling input from users, and managing interactions with the data so that any changes in storage are also reflected in the view that the user sees. There are several packages that can help with persistent data on client, each with different use cases -- you only need to utilize one of the packages for this assignment. Understanding how these components interact is important any time you are developing a responsive and dynamic web or mobile application. Regardless of the framework, it is important to be able to display information that aligns with the current state of the application's data.
+The goal of Assignment 4 is to give you experience with local data persistence (storing data on the client), handling user input, and managing interactions with stored data so that any changes in storage are reflected in the UI the user sees. Flutter provides several packages for local data persistence, each suited to different use cases. For this assignment, you only need to utilize one persistence approach. Understanding how persistent data, application state, and the UI interact is important when building responsive and dynamic web or mobile applications. Regardless of the framework or platform, applications should always display information that accurately reflects the current state of their data.
 
 * [Requirements](#requirements)
 * [Getting Graded](#getting-graded)
@@ -36,12 +36,16 @@ In this assignment your app needs to:
 
 Also make sure that you:
 
-  * Submit the assignment correctly
-    * Use a branch called `assignment4`
-    * Submit to your CSCI567 GitLab repo
-      * You may submit your app as either an Android app or a web app. Your CSCI567 GitLab repo on the `assignment4` branch should contain (at minimum):
-        * Android submission: the code for your app (the project directory) and the APK file that you created for your app
-        * Web submission: the code for your app (the project directory), the `.gitlab-ci.yml` file that defines the CI/CD pipeline for your GitLab repo, and a file called `web.md` that contains the URL to your project hosted online through GitLab Pages
+* Include at least one meaningful modification beyond the in-class example
+  * In-class examples demonstrate core patterns and concepts. You may use these examples as a starting point, but each assignment submission must include one or more meaningful modifications or extensions.
+    * The assignment requirements already require you to make a modification beyond the class example (store an additional field of a different data type in local storage)
+    * You may also want to include additional fields, allow users to edit or delete stored data, or display a message when no data exists yet.
+* Submit the assignment correctly
+  * Use a branch called `assignment4`
+  * Submit to your CSCI567 GitLab repo
+    * You may submit your app as either an Android app or a web app. Your CSCI567 GitLab repo on the `assignment4` branch should contain (at minimum):
+      * Android submission: the code for your app (the project directory) and the APK file that you created for your app
+      * Web submission: the code for your app (the project directory), the `.gitlab-ci.yml` file that defines the CI/CD pipeline for your GitLab repo, and a file called `web.md` that contains the URL to your project hosted online through GitLab Pages
 
 As long as your app does the tasks described above and is submitted correctly, you will get credit for this assignment.
 

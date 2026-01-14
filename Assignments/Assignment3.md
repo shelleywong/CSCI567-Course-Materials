@@ -1,6 +1,8 @@
 # Assignment 3 - Simple UI
 
-The goal of Assignment 3 is to give you experience creating a simple UI (user interface) with Flutter. Have fun! This is a great time to start thinking about how you want your final project to look, or to just play around, learn about different Flutter widgets and features, and figure out how you can customize your app. Flutter has some default style, but there are many ways to make your app look unique!
+The goal of Assignment 3 is to give you experience creating a simple user interface (UI) with Flutter and updating that UI in response to user interaction. In Flutter, you do not change the UI directly; instead, you change the application’s state, and Flutter rebuilds the UI to reflect that state.
+
+This is a great time to start thinking about how you want your final project to look, or to experiment with different widgets, layouts, and features. Flutter provides default styling, but there are many ways to customize your app and make it your own. Have fun!
 
 * [Requirements](#requirements)
 * [Getting Graded](#getting-graded)
@@ -32,12 +34,16 @@ In this assignment your app needs to:
       * The text in each Text widget should have its own unique style.
       * The [TextStyle](https://api.flutter.dev/flutter/painting/TextStyle-class.html) class is used to format and paint text. **Use at least 2 TextStyle properties** to style each Text widget (notice that you can make changes to color, font, decoration, size, spacing, and more)
 * **Make Updates When Each Button Is Pressed**
-  * When each button is tapped, it should make a change that is visible in the app.
+  * When a user interacts with each button (i.e. when the button is clicked), it must modify application state, and the UI must visibly update as a result of that state change.
   * In at least one case, the contents of a Text widget must be updated when a button is pressed. The other buttons may update a Text widget or another aspect of your web app. Some ideas: change the app's background color, include some basic navigation between screens, change button or text style, display an AlertDialog, etc.
   * Remember that the label of each button (e.g. text or icon) should give some indication of what the button does when pressed
 
 Also make sure that you:
 
+* Include at least one meaningful modification beyond the in-class example
+  * In-class examples demonstrate core patterns and concepts. You may use these examples as a starting point, but each assignment submission must include one or more meaningful modifications or extensions. Some examples of modifications you could make are included below:
+    * Change the behavior/purpose of the buttons (e.g. do more than just update a counter -- update color, text size/font, do some math, use a button for navigation or an alert, etc)
+    * Change the layout structure (e.g. different usage of rows/columns, add spacing)
 * Submit the assignment correctly
   * Use a branch called `assignment3`
   * Submit to your CSCI567 GitLab repo

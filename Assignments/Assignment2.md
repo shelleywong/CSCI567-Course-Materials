@@ -13,6 +13,10 @@ The Flutter framework allows you to build natively compiled, multi-platform appl
 * Create a static web app that displays "CSCI567 Hello World" in a Text widget
 * Get your web app deployed and hosted using GitLab Pages
   * Create a `.gitlab-ci.yml` file with a basic CI/CD pipeline
+* Add at least 1 meaningful addition beyond the base requirements. Choose one of the options below, or propose an equivalent modification:
+  * Add a second widget in addition to the main text (e.g. another Text widget that displays the current semester or an appropriate icon or image)
+  * Include an app theme and modify the theme color or text styling
+  * Change the displayed text based on a variable (e.g. add "Android" or "Web" to the base text, and update what gets displayed depending on if the app is running on Android or Web)
 * Submit the assignment correctly
   * Use a branch called `assignment2`
   * Submit to your CSCI567 GitLab repo

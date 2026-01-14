@@ -117,6 +117,10 @@ Remember, the final submission for Assignment 1 may seem simple, but before you 
 
 * Create an app that displays "CSCI567 Hello World" in a Text widget
 * Create an APK for your app
+* Add at least 1 meaningful addition beyond the base requirements. Choose one of the options below, or propose an equivalent modification:
+  * Add a second widget in addition to the main text (e.g. another Text widget that displays the current semester or an appropriate icon or image)
+  * Include an app theme and modify the theme color or text styling
+  * Change the displayed text based on a variable (e.g. add "Android" or "Web" to the base text, and update what gets displayed depending on if the app is running on Android or Web)
 * Submit the assignment correctly
   * Use a branch called `assignment1`
   * Submit to your CSCI567 GitLab repo

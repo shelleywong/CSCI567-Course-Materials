@@ -116,10 +116,14 @@ touch README.md
 5. Open README.md with the editor of your choice (e.g. vim, VSCode)
 6. Edit your README.md file to include the following information, using the style specified -- feel free to reference the [Markdown Style Guide](https://handbook.gitlab.com/docs/markdown-guide/) for more information. (Note that spacing matters when writing markdown)
   * Add your First and Last name as an `h2` heading
-  * On a separate line, add the following text (use the current semester): "Private repo for CSCI 567 assignments: Fall 2025"
-    * Give emphasis to the current semester (e.g. "Fall 2025") using (**bold** and/or _italics_)
+  * On a separate line, add the following text (use the current semester): "Private repo for CSCI 567 assignments: Spring 2026"
+    * Give emphasis to the current semester (e.g. "Spring 2026") using (**bold** and/or _italics_)
   * Add a **horizontal line** below the current semester
   * Below the horizontal line, add an **ordered or unordered list** that contains the following two items: (1) "Chico State Username: " followed by the username you use to login to the Chico State Portal, and (2) "GitLab Username: " followed by the username you use to login to GitLab
+  * Add at least 1 meaningful addition beyond the base requirements. Choose one of the options below, or propose an equivalent modification:
+    * Add a second section using a different heading level. In this section, you can include a short paragraph explaining your project idea or interests.
+    * Include a code block with syntax highlighting (e.g. a simple "Hello World" example or something that would display some information about you).
+    * Add a link to an external resource (a course site, Flutter docs, etc)
 7. After you have finished editing the README.md file, save your changes.
 8. Check the working tree status (you should see that you are on the main branch and have README.md as an untracked file):
 ```
@@ -138,7 +142,7 @@ git commit -m "add README"
 git push --set-upstream origin main
 ```
   * Note: you only need to include `--set-upstream` the first time you push to a branch -- the next time you push to the `main` branch, you can simply use `git push` or `git push origin main`
-12. Now go to your CSCI567 repo on GitLab, reload the page, and confirm that you have added a README.md that contains the details specified above. It should look something like this:
+12. Now go to your CSCI567 repo on GitLab, reload the page, and confirm that you have added a README.md that contains the details specified above. The base requirements look something like this:
 
 ![README example](/Assignments/Images/README_example.png)
 
