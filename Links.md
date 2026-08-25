@@ -71,9 +71,3 @@
 * [Android Studio](https://developer.android.com/studio) - The official integrated development environment (IDE) for Android app development. Useful if you want to use an Android emulator.
 
 * [Atom Editor](https://atom.io/) - Free "hackable" text editor from GitHub. Should be installed on the lab machines as well.
-
-* [Ubuntu](http://www.ubuntu.com/) - Linux distribution based on Debian and composed mostly of free and open-source software.
-
-* [Xubuntu](http://xubuntu.org/) - Distro of Linux on the lab machines using the XFCE desktop environment.
-
-* [Dev Docs](http://devdocs.io/) - Searchable documentation of many popular languages. Includes C documentation, which is what we'll be using primarily in this course. But great resource for all of you long term.
