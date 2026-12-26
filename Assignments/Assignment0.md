@@ -80,12 +80,10 @@ $ git config --global user.email johndoe@example.com
 For this course, you will complete all programming assignments (with the possible exception of your final project) in your private GitLab repo that is part of the CSUChico/CSCI567 group. The group is private -- you will only be able to access it after you have generated a CSCI567 repo and joined the group.
 
 1. Go to the [Repo Generator](https://repo.dixon.phd/) page and select your course (CSCI 567)
-2. Fill out the form with your First Name, Last Name, GitLab username, and the Course Token (provided during lecture).
-  * If you are retaking CSCI 567, you may receive an error that you have already generated a repo. Email or talk to the instructor about getting your repo updated for the current semester (you will not submit the form again in this case).
-  * Make sure you enter everything correctly -- if you enter a valid, existing GitLab username but it is not your GitLab username, a different person will receive the invite.
-  * Click the button to Generate a GitLab Repo.
-  * If you run into any issues with generating a GitLab repo in the CSUChico/CSUC-CSCI567 group, talk to the instructor!
-3. After submitting the form, go to [gitlab.com/CSUChico/CSUC-CSCI567](https://gitlab.com/CSUChico/CSUC-CSCI567) and see if you have access to the CSUC-CSCI567 group. You should see a private repo generated for you. The repo will have a name in this format: `CSCI567-Semester-FirstName-LastName`.
+2. Fill out the form to Generate a CSCI 567 Repo. You will need your First Name, Last Name, access to an existing GitLab user account, and the Course Token (provided during lecture).
+  * Click the **Generate Repo** button to generate a GitLab repo in the CSUC-CSCI567 group.
+  * If you run into any issues or errors when trying to generate a GitLab repo in the CSUChico/CSUC-CSCI567 group, talk to the instructor!
+3. After submitting the form, go to [gitlab.com/CSUChico/CSUC-CSCI567](https://gitlab.com/CSUChico/CSUC-CSCI567) and confirm you have access to the CSUC-CSCI567 group. You should see a private repo generated for you. The repo will have a name in this format: `CSCI567-Semester-FirstName-LastName`.
 4. If you click on the repo, you should see that it is empty. Now you should use the command line instructions to "Create a new repository". The steps described below are given in the empty repo -- the main difference is that you need to add some additional information to the README for Assignment 0.
 
 ## Add a README file on the main branch
